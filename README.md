@@ -84,7 +84,7 @@ rama = {
 | 🏭 **InventoTrack** | Full-stack inventory & finance dashboard with real-time stock management | Python, Flask, MongoDB, Docker |
 | ⚙️ **Data Pipeline Automation** | ETL pipeline for large-scale data processing and reporting | Apache Spark, PostgreSQL, Python |
 | 🌐 **Personal Portfolio** | Interactive 3D portfolio web with animated UI | Three.js, Node.js, HTML/CSS |
-
+:
 </div>
 
 ---
@@ -112,7 +112,7 @@ rama = {
 ```
 📊 General Staff (Internship)  │  BPS Kabupaten Banyuasin  │  2022 – 2023
    └─ Validated gov. census data with 98% accuracy · Excel · SPSS · Field Survey
-
+a
 📦 Warehouse Data Operations   │  PT. Indomarco Prismatama  │  2024 – 2025
    └─ Managed inventory data · 100% delivery quota · WMS · Cross-team coordination
 ```
@@ -129,6 +129,13 @@ rama = {
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=TenKai231&theme=midnight-purple&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" width="500"/>
 
 </div>
+
+---
+
+## ⏱️ WakaTime Stats
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 ---
 
