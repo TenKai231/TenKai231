@@ -17,6 +17,7 @@ jobs:
       - name: Update README with WakaTime stats
         uses: anmol098/waka-readme-stats@master
         with:
+          # This secret must contain a WakaTime personal OAuth token, not an API key.
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           SHOW_OS: "True"
